@@ -6,9 +6,7 @@ class Solution {
             int boxes = Math.min(b[0], truckSize);
             uc+= boxes*b[1];
             truckSize -= boxes;
-        if (truckSize == 0) {
-                break;
-            }
+        
         }
         return uc;
     }
