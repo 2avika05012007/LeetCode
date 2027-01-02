@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/2avika05012007/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/2avika05012007/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/2avika05012007/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/2avika05012007/LeetCode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/2avika05012007/LeetCode/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/2avika05012007/LeetCode/tree/master/0115-distinct-subsequences) |
 | [0338-counting-bits](https://github.com/2avika05012007/LeetCode/tree/master/0338-counting-bits) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/2avika05012007/LeetCode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/2avika05012007/LeetCode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/2avika05012007/LeetCode/tree/master/0049-group-anagrams) |
+| [0055-jump-game](https://github.com/2avika05012007/LeetCode/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/2avika05012007/LeetCode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/2avika05012007/LeetCode/tree/master/0057-insert-interval) |
 | [0066-plus-one](https://github.com/2avika05012007/LeetCode/tree/master/0066-plus-one) |
@@ -718,6 +720,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/2avika05012007/LeetCode/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/2avika05012007/LeetCode/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/2avika05012007/LeetCode/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/2avika05012007/LeetCode/tree/master/0316-remove-duplicate-letters) |
 | [0334-increasing-triplet-subsequence](https://github.com/2avika05012007/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
